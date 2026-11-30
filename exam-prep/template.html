@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Révisions examens : Droit du travail & Économie européenne</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1d1d1f;--mut:#6b6b70;--line:#e3e1da;--acc:#1f4e8c;--acc2:#e8eef7;--ok:#1b7f4b;--okbg:#e4f4ea;--ko:#b3261e;--kobg:#fbe9e7;--warn:#9a6b00;--warnbg:#fdf3d8}
+@media(prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e21;--tx:#f1f1f3;--mut:#9a9aa2;--line:#303034;--acc:#7fb0f0;--acc2:#1f2a3a;--ok:#5fd08c;--okbg:#17301f;--ko:#ff8a80;--kobg:#3a1c1a;--warn:#e8b84a;--warnbg:#33290f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 80px}
+.subj{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--line);padding:4px;border-radius:14px;position:sticky;top:8px;z-index:5}
+.subj button{border:0;background:transparent;color:var(--mut);padding:11px 6px;border-radius:10px;font:600 15px inherit;font-family:inherit;cursor:pointer}
+.subj button.on{background:var(--card);color:var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+h1{font-size:22px;margin:18px 0 2px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:14px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:999px;font:500 14px inherit;font-family:inherit;cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+details.card{padding:0}
+details.card>summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:650;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::after{content:"＋";color:var(--acc);font-size:18px}
+details.card[open]>summary::after{content:"−"}
+details.card ul{margin:0;padding:0 16px 14px 34px}
+details.card li{margin:7px 0}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--tx);padding:11px 16px;border-radius:12px;font:600 15px inherit;font-family:inherit;cursor:pointer}
+.btn.p{background:var(--acc);color:#fff;border-color:var(--acc)}
+.btn.ok{background:var(--okbg);color:var(--ok);border-color:var(--ok)}
+.btn.ko{background:var(--kobg);color:var(--ko);border-color:var(--ko)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row.sp{justify-content:space-between}
+.prog{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 12px}
+.prog>i{display:block;height:100%;background:var(--acc)}
+.fc{min-height:210px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;font-size:19px;user-select:none}
+.fc small{color:var(--mut);display:block;margin-bottom:10px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.fc.back{background:var(--acc2);border-color:var(--acc);font-size:17px;text-align:left}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit;cursor:pointer}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:600}
+.opt.ko{background:var(--kobg);border-color:var(--ko);color:var(--ko)}
+.note{background:var(--warnbg);color:var(--warn);border-radius:12px;padding:10px 14px;font-size:14px;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;width:38%}
+.empty{text-align:center;padding:36px 18px}
+.empty h2{margin:0 0 8px}
+.tag{display:inline-block;font-size:12px;background:var(--acc2);color:var(--acc);padding:2px 8px;border-radius:99px;margin-left:6px}
+textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);padding:10px;font:inherit;margin-top:8px}
+.score{font-size:42px;font-weight:700;text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="subj" id="subj"></div>
+  <div id="app"></div>
+</div>
+/*__DATA__*/
+<script>
+(function(){
+var SUBJECTS=[{id:"droit",label:"⚖️ Droit du travail"},{id:"eco",label:"🇪🇺 Économie européenne"}];
+var TABS=[["fiche","Fiche"],["cards","Flashcards"],["quiz","QCM"],["open","Questions"],["keys","Chiffres clés"]];
+var store={};try{store=JSON.parse(localStorage.getItem("exam-prep")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("exam-prep",JSON.stringify(store))}catch(e){}}
+store.st=store.st||{};
+var st={subj:"droit",tab:"fiche"};
+var h=(location.hash||"").replace("#","");
+if(h){var p=h.split("-");if(SUBJECTS.some(function(s){return s.id===p[0]}))st.subj=p[0];if(p[1]&&TABS.some(function(t){return t[0]===p[1]}))st.tab=p[1]}
+else if(store.last){st.subj=store.last.subj||"droit";st.tab=store.last.tab||"fiche"}
+function S(){var k=st.subj;store.st[k]=store.st[k]||{known:{},quiz:null,fc:{i:0,flip:false,only:false}};return store.st[k]}
+function $(s){return document.querySelector(s)}
+function esc(t){return String(t).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function go(subj,tab){if(subj)st.subj=subj;if(tab)st.tab=tab;store.last={subj:st.subj,tab:st.tab};save();try{history.replaceState(null,"","#"+st.subj+"-"+st.tab)}catch(e){}render()}
+
+function render(){
+  $("#subj").innerHTML=SUBJECTS.map(function(s){return '<button class="'+(s.id===st.subj?"on":"")+'" data-s="'+s.id+'">'+s.label+'</button>'}).join("");
+  var D=window.DATA[st.subj],app=$("#app");
+  if(!D){app.innerHTML='<div class="card empty"><h2>🇪🇺 Économie européenne</h2><p>Pas encore de contenu. Envoie-moi tes documents de cours : je génère ici la même chose que pour le droit (fiche, flashcards, QCM, questions, chiffres clés).</p></div>';return}
+  var html='<h1>'+esc(D.title)+'</h1><p class="sub">'+esc(D.sub)+'</p><div class="tabs">'+TABS.map(function(t){return '<button class="'+(t[0]===st.tab?"on":"")+'" data-t="'+t[0]+'">'+t[1]+'</button>'}).join("")+'</div><div id="pane"></div>';
+  app.innerHTML=html;
+  ({fiche:fiche,cards:cards,quiz:quiz,open:open,keys:keys})[st.tab](D,$("#pane"));
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-s]");if(b){go(b.dataset.s,null);return}
+  b=e.target.closest("[data-t]");if(b){go(null,b.dataset.t);return}
+});
+window.addEventListener("hashchange",function(){var p=location.hash.replace("#","").split("-");if(p[0]&&(p[0]!==st.subj||(p[1]&&p[1]!==st.tab))){if(SUBJECTS.some(function(s){return s.id===p[0]}))st.subj=p[0];if(p[1]&&TABS.some(function(t){return t[0]===p[1]}))st.tab=p[1];render()}});
+
+function fiche(D,el){
+  el.innerHTML='<div class="row" style="margin-bottom:6px"><button class="btn" id="openall">Tout ouvrir / fermer</button></div>'+D.fiche.map(function(s){return '<details class="card"><summary>'+esc(s.t)+'</summary><ul>'+s.items.map(function(i){return '<li>'+i+'</li>'}).join("")+'</ul></details>'}).join("");
+  var open=false;$("#openall").onclick=function(){open=!open;el.querySelectorAll("details").forEach(function(d){d.open=open})};
+}
+
+function cards(D,el){
+  var s=S(),fc=s.fc,N=D.cards.length;
+  var idx=[];for(var i=0;i<N;i++){if(!fc.only||!s.known[i])idx.push(i)}
+  var known=Object.keys(s.known).filter(function(k){return s.known[k]}).length;
+  if(!idx.length){el.innerHTML='<div class="card empty"><h2>🎉 Tout est su</h2><p>'+known+'/'+N+' cartes maîtrisées.</p><button class="btn p" id="reset">Tout remettre à zéro</button> <button class="btn" id="all">Voir toutes les cartes</button></div>';$("#reset").onclick=function(){s.known={};save();render()};$("#all").onclick=function(){fc.only=false;save();render()};return}
+  if(fc.i>=idx.length)fc.i=0;var cur=idx[fc.i],c=D.cards[cur];
+  el.innerHTML='<div class="row sp"><span class="sub">Carte '+(fc.i+1)+'/'+idx.length+' · maîtrisées '+known+'/'+N+'</span><label class="sub"><input type="checkbox" id="only" '+(fc.only?"checked":"")+'> seulement « à revoir »</label></div><div class="prog"><i style="width:'+(known/N*100)+'%"></i></div>'+
+  '<div class="card fc '+(fc.flip?"back":"")+'" id="card"><small>'+(fc.flip?"Réponse":"Question")+'</small>'+esc(fc.flip?c[1]:c[0])+'</div>'+
+  '<div class="row"><button class="btn" id="prev">←</button><button class="btn" id="flip" style="flex:1">Retourner</button><button class="btn" id="next">→</button></div>'+
+  '<div class="row" style="margin-top:8px"><button class="btn ko" id="rev" style="flex:1">À revoir</button><button class="btn ok" id="got" style="flex:1">Je sais ✓</button></div>'+
+  '<div class="row" style="margin-top:8px"><button class="btn" id="shuf">🔀 Mélanger</button></div>';
+  function flip(){fc.flip=!fc.flip;save();render()}
+  function mv(d){fc.i=(fc.i+d+idx.length)%idx.length;fc.flip=false;save();render()}
+  $("#card").onclick=flip;$("#flip").onclick=flip;$("#prev").onclick=function(){mv(-1)};$("#next").onclick=function(){mv(1)};
+  $("#got").onclick=function(){s.known[cur]=true;fc.flip=false;if(fc.only){}else{fc.i=(fc.i+1)%idx.length}save();render()};
+  $("#rev").onclick=function(){s.known[cur]=false;mv(1)};
+  $("#only").onchange=function(e){fc.only=e.target.checked;fc.i=0;save();render()};
+  $("#shuf").onclick=function(){fc.i=Math.floor(Math.random()*idx.length);fc.flip=false;save();render()};
+}
+
+function quiz(D,el){
+  var s=S();
+  if(!s.quiz||s.quiz.n!==D.quiz.length){s.quiz=null}
+  if(!s.quiz){
+    el.innerHTML='<div class="card"><p>'+D.quiz.length+' questions. Les options sont mélangées à chaque fois ; les erreurs sont proposées en rejeu.</p><div class="row"><button class="btn p" id="go">Commencer</button></div></div>'+(store.last_score&&store.last_score[st.subj]?'<p class="sub">Dernier score : '+store.last_score[st.subj]+'</p>':"");
+    $("#go").onclick=function(){s.quiz={n:D.quiz.length,order:shuffle(D.quiz.map(function(_,i){return i})),pos:0,wrong:[],right:0,pick:null,opts:null};save();render()};return;
+  }
+  var Q=s.quiz;
+  if(Q.pos>=Q.order.length){
+    var sc=Q.right+"/"+Q.order.length;store.last_score=store.last_score||{};store.last_score[st.subj]=sc+" ("+Math.round(Q.right/Q.order.length*100)+" %)";save();
+    el.innerHTML='<div class="card"><div class="score">'+sc+'</div><p style="text-align:center" class="sub">'+Math.round(Q.right/Q.order.length*100)+' %</p><div class="row" style="justify-content:center">'+(Q.wrong.length?'<button class="btn p" id="redo">Rejouer mes '+Q.wrong.length+' erreurs</button>':"")+'<button class="btn" id="again">Tout recommencer</button></div></div>';
+    if($("#redo"))$("#redo").onclick=function(){s.quiz={n:D.quiz.length,order:shuffle(Q.wrong),pos:0,wrong:[],right:0,pick:null,opts:null};save();render()};
+    $("#again").onclick=function(){s.quiz=null;save();render()};return;
+  }
+  var q=D.quiz[Q.order[Q.pos]];
+  if(!Q.opts)Q.opts=shuffle([q.ok].concat(q.ko));
+  var done=Q.pick!==null;
+  el.innerHTML='<div class="row sp"><span class="sub">Question '+(Q.pos+1)+'/'+Q.order.length+'</span><span class="sub">✓ '+Q.right+' · ✗ '+Q.wrong.length+'</span></div><div class="prog"><i style="width:'+(Q.pos/Q.order.length*100)+'%"></i></div><div class="card"><b>'+esc(q.q)+'</b>'+
+  Q.opts.map(function(o,i){var c="";if(done){if(o===q.ok)c=" ok";else if(i===Q.pick)c=" ko"}return '<button class="opt'+c+'" data-i="'+i+'" '+(done?"disabled":"")+'>'+esc(o)+'</button>'}).join("")+
+  (done?'<div class="note">'+esc(q.e)+'</div><button class="btn p" id="nx">Suivant →</button>':"")+'</div><button class="btn" id="quit">Arrêter</button>';
+  el.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){var i=+b.dataset.i;Q.pick=i;if(Q.opts[i]===q.ok)Q.right++;else Q.wrong.push(Q.order[Q.pos]);save();render()}});
+  if(done)$("#nx").onclick=function(){Q.pos++;Q.pick=null;Q.opts=null;save();render()};
+  $("#quit").onclick=function(){s.quiz=null;save();render()};
+}
+
+function open(D,el){
+  el.innerHTML='<p class="sub">Réponds de mémoire dans la zone (rien n\'est envoyé), puis déplie le plan modèle pour te corriger.</p>'+D.open.map(function(o,i){return '<details class="card"><summary>'+esc(o.q)+'</summary><div style="padding:0 16px 14px"><textarea placeholder="Ma réponse de mémoire…" data-k="open'+i+'"></textarea><p><b>Plan modèle</b></p><ol>'+o.plan.map(function(p){return '<li>'+esc(p)+'</li>'}).join("")+'</ol></div></details>'}).join("");
+  var s=S();s.notes=s.notes||{};
+  el.querySelectorAll("textarea").forEach(function(t){t.value=s.notes[t.dataset.k]||"";t.oninput=function(){s.notes[t.dataset.k]=t.value;save()}});
+}
+
+function keys(D,el){
+  el.innerHTML='<div class="card"><table>'+D.keys.map(function(k){return '<tr><td>'+esc(k[0])+'</td><td>'+esc(k[1])+'</td></tr>'}).join("")+'</table></div>';
+}
+render();
+})();
+</script>
+</body>
+</html>
