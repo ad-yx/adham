@@ -230,3 +230,14 @@ window.DATA.droit = {
     ["Licenciement abusif","art. 13 de la Constitution · formulaire n° 6 supprimé"]
   ]
 };
+
+// ---- Chapter tagging (Chapitre I = définition, sources, évolution ; Chapitre II = aspects particuliers / loi 14 de 2025)
+(function(D){
+  D.chapters=[{n:1,label:"Définition, sources et évolution du droit du travail"},{n:2,label:"Traits caractéristiques du nouveau code du travail égyptien"}];
+  D.fiche.forEach(function(s,i){s.ch=i<5?1:2});
+  D.cards.forEach(function(c,i){c[2]=i<=21?1:2});      // 0-21 ch.1 ; 22+ ch.2
+  D.quiz.forEach(function(q,i){q.ch=i<=9?1:2});        // 0-9 ch.1 ; 10+ ch.2
+  D.open.forEach(function(o,i){o.ch=i<=3?1:2});        // 0-3 ch.1 ; 4+ ch.2
+  var k1={1:1,2:1,3:1,4:1,5:1,6:1,7:1};                // lois précédentes, projet, salariés, OIT, constitutions, charte env., DDHC
+  D.keys.forEach(function(k,i){k[2]=k1[i]?1:2});
+})(window.DATA.droit);
