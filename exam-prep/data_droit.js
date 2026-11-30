@@ -155,40 +155,6 @@ window.DATA.droit = {
     ["Tribunaux spécialisés du travail ?","Créés pour la 1re fois : licenciements, chômage technique, contrats ; délai max 90 jours."],
     ["Quel article de la Constitution est cité contre le licenciement abusif ?","L'article 13."]
   ],
-  quiz: [
-    {q:"Le droit du travail régit :", ok:"Uniquement le travail subordonné", ko:["Tout travail, y compris indépendant","Uniquement le travail des fonctionnaires","Le travail des entreprises publiques seulement"], e:"Seul le travail pour le compte d'autrui, sous subordination."},
-    {q:"Les conventions internationales ratifiées priment :", ok:"Les lois antérieures et postérieures à la ratification", ko:["Seulement les lois antérieures","Seulement les lois postérieures","Aucune loi nationale"], e:"Elles priment les lois antérieures ET postérieures."},
-    {q:"Les recommandations de l'OIT sont :", ok:"Non contraignantes, un guide pour les gouvernements", ko:["Contraignantes pour tous les États","Contraignantes pour les seuls États membres","Équivalentes aux conventions"], e:"Pas de caractère impératif."},
-    {q:"L'OIT a été créée par :", ok:"Le Traité de Versailles (28 juin 1919)", ko:["La charte de l'ONU (1945)","La Constitution égyptienne de 2014","La Déclaration de 1789"], e:"Traité de Versailles, 1919."},
-    {q:"Nombre de conventions élaborées par l'OIT de 1919 à 1974 :", ok:"140", ko:["40","98","300"], e:"140 conventions."},
-    {q:"Quelle notion est une création jurisprudentielle ?", ok:"La faute lourde", ko:["Le salaire minimum","Le congé de maternité","Le règlement intérieur"], e:"Les tribunaux ont distingué faute lourde et faute ordinaire."},
-    {q:"Au bas de la hiérarchie des normes se trouve :", ok:"Le règlement intérieur", ko:["La jurisprudence","La convention collective","Le décret"], e:"Tout en bas : le règlement intérieur."},
-    {q:"Une convention collective peut déroger à la loi :", ok:"Dans un sens plus favorable aux travailleurs", ko:["Toujours","Jamais","Seulement dans un sens moins favorable"], e:"Ordre public respecté, dérogation favorable permise."},
-    {q:"La séquence des lois égyptiennes du travail est :", ok:"137/1983 → 12/2003 → 14/2025", ko:["12/2003 → 137/1983 → 14/2025","137/1983 → 14/2025 → 12/2003","148/2019 → 12/2003 → 14/2025"], e:"1983, 2003, 2025."},
-    {q:"Le projet de nouvelle loi a été lancé en :", ok:"2014, après la révolution de 2011", ko:["2003, avant la révolution","2019","2025 directement"], e:"Lancement 2014, promulgation 2025 (une décennie)."},
-    {q:"Le nouveau code égyptien est entré en vigueur le :", ok:"1er septembre 2025", ko:["1er janvier 2025","1er septembre 2014","28 juin 2025"], e:"Loi n° 14 de 2025, en vigueur le 1er septembre 2025."},
-    {q:"Lequel n'est PAS un des 4 caractères du droit du travail ?", ok:"Un droit de réciprocité", ko:["Un droit protecteur","Un droit interdisciplinaire","Un droit d'instabilité"], e:"C'est un droit d'inégalité, pas de réciprocité."},
-    {q:"Qu'est-ce qui remet en cause le caractère protecteur du droit du travail ?", ok:"La flexibilité", ko:["La subordination","La ratification des conventions","Le code civil"], e:"La flexibilité (profit de l'entreprise) → instabilité."},
-    {q:"Une renonciation à ses créances signée dans les 3 mois après la fin du contrat est :", ok:"Nulle : le salarié peut toujours les réclamer", ko:["Valable","Valable si écrite","Valable si devant témoin"], e:"Art. 6 : renonciation nulle pendant le contrat ou dans les 3 mois suivant son expiration."},
-    {q:"L'article 6 s'applique aux contrats conclus avant la loi :", ok:"Oui (rétroactivité protectrice)", ko:["Non, jamais","Seulement s'ils sont collectifs","Seulement dans le secteur public"], e:"Même conclus avant l'entrée en vigueur."},
-    {q:"Âge minimum d'emploi d'un enfant :", ok:"15 ans (formation dès 14)", ko:["12 ans","14 ans pour l'emploi","18 ans"], e:"Emploi interdit avant 15 ans ; formation dès 14 ans."},
-    {q:"Durée max quotidienne de travail d'un enfant :", ok:"6 heures (max 4 h consécutives)", ko:["8 heures","4 heures au total","7 heures"], e:"6 h/jour, pause ≥ 1 h, 4 h consécutives max."},
-    {q:"L'enfant ne peut pas travailler entre :", ok:"19 h et 7 h", ko:["22 h et 6 h","18 h et 8 h","20 h et 5 h"], e:"19 h → 7 h, plus pas d'heures supp, repos hebdo, fériés."},
-    {q:"L'apprentissage se fait :", ok:"En échange d'une rémunération", ko:["Gratuitement","Sans formation structurée","Uniquement à l'école"], e:"Formation structurée contre rémunération."},
-    {q:"Le congé de maternité est de :", ok:"4 mois, dont ≥ 45 jours après l'accouchement", ko:["3 mois","6 mois","4 mois, dont ≥ 90 jours après"], e:"Art. 54 ; avant : 3 mois."},
-    {q:"Combien de fois peut-on bénéficier du congé de maternité dans sa carrière ?", ok:"3 fois", ko:["2 fois","5 fois","Sans limite"], e:"« pas plus de trois fois »."},
-    {q:"La femme enceinte voit ses heures réduites d'au moins 1 h à partir :", ok:"Du 6e mois", ko:["Du 3e mois","Du 9e mois","Dès la déclaration"], e:"6e mois de grossesse."},
-    {q:"Période d'allaitement protégée :", ok:"2 ans, 2 pauses ≥ ½ h, comptées comme temps de travail", ko:["1 an, 1 pause d'1 h non payée","6 mois, 3 pauses","2 ans, pauses non rémunérées"], e:"Art. 56."},
-    {q:"Le congé sans solde pour enfant exige :", ok:"Établissement de 50 travailleurs et ≥ 1 an d'ancienneté", ko:["Établissement de 100 travailleurs","Aucune ancienneté","3 ans d'ancienneté"], e:"Art. 57 : ≤ 2 ans, 3 fois max."},
-    {q:"Une crèche est obligatoire à partir de :", ok:"100 travailleuses dans un même lieu", ko:["50 travailleurs","100 travailleurs (tous sexes)","20 travailleuses"], e:"Art. 60."},
-    {q:"Durée hebdomadaire maximale légale :", ok:"48 heures (8 h/jour)", ko:["40 heures","44 heures","60 heures"], e:"8 h/jour ou 48 h/semaine ; repos ≥ 24 h."},
-    {q:"Le congé annuel passe à 30 jours :", ok:"Après 10 ans d'ancienneté ou à 50 ans", ko:["Après 5 ans","Après 20 ans","À 45 ans"], e:"21 jours de base."},
-    {q:"L'augmentation annuelle minimale obligatoire est de :", ok:"3 % du salaire soumis aux cotisations", ko:["7 %","10 %","1 %"], e:"7 % était la version de 2016 (critique du cours)."},
-    {q:"Amende pour violation du salaire minimum :", ok:"2 000 à 20 000 L.E. par salarié", ko:["200 à 2 000 L.E. au total","50 000 L.E. fixe","Emprisonnement obligatoire"], e:"Jugée trop faible par le cours."},
-    {q:"Le formulaire n° 6 était :", ok:"Une lettre de démission préalable, désormais illégale", ko:["Un contrat d'apprentissage","Un formulaire de congé","Une déclaration d'accident"], e:"Il permettait de licencier à tout moment."},
-    {q:"Délai maximal de traitement devant les tribunaux spécialisés du travail :", ok:"90 jours", ko:["30 jours","6 mois","1 an"], e:"Licenciements, chômage technique, contrats."},
-    {q:"Quel article de la Constitution interdit le licenciement abusif (selon le cours) ?", ok:"L'article 13", ko:["L'article 6","L'article 53","L'article 54"], e:"Art. 6, 53, 54 sont des articles de la loi de 2025."}
-  ],
   open: [
     {q:"Définissez le droit du travail et expliquez pourquoi il protège le salarié.", plan:["Définition : règles applicables aux relations individuelles et collectives sous autorité","Champ : travail subordonné uniquement (pas les indépendants)","Subordination → dépendance → fonction protectrice contre l'arbitraire","Domaines couverts (contrat, salaire, durée, congés, discipline, licenciement, grève…)"]},
     {q:"Présentez les sources internationales du droit du travail.", plan:["Conventions (ratifiées, priment lois antérieures et postérieures) vs recommandations (guides)","Bilatéral (Égypte–France) / multilatéral (UE)","ONU : Déclaration 1789, charte droits éco./sociaux, charte environnement 2004","OIT : Versailles 1919, but, organes CIT/BIT/CA, rapports annuels, 140 conventions 1919–1974"]},
@@ -236,7 +202,6 @@ window.DATA.droit = {
   D.chapters=[{n:1,label:"Définition, sources et évolution du droit du travail"},{n:2,label:"Traits caractéristiques du nouveau code du travail égyptien"}];
   D.fiche.forEach(function(s,i){s.ch=i<5?1:2});
   D.cards.forEach(function(c,i){c[2]=i<=21?1:2});      // 0-21 ch.1 ; 22+ ch.2
-  D.quiz.forEach(function(q,i){q.ch=i<=9?1:2});        // 0-9 ch.1 ; 10+ ch.2
   D.open.forEach(function(o,i){o.ch=i<=3?1:2});        // 0-3 ch.1 ; 4+ ch.2
   var k1={1:1,2:1,3:1,4:1,5:1,6:1,7:1};                // lois précédentes, projet, salariés, OIT, constitutions, charte env., DDHC
   D.keys.forEach(function(k,i){k[2]=k1[i]?1:2});
