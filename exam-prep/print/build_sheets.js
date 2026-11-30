@@ -11,10 +11,10 @@ html,body{margin:0;background:#fff;color:#000;font-family:"Liberation Sans",Aria
 h1{margin:0;font-size:15pt;letter-spacing:.02em;border-bottom:1.2pt solid #000;padding-bottom:1mm;display:flex;justify-content:space-between;align-items:baseline}
 h1 small{font-size:8.5pt;font-weight:400}
 .chap{margin-top:2mm}
-.chap>.cn{color:#fff;font-weight:700;font-size:1.12em;padding:.7mm 2mm;border-radius:1mm 1mm 0 0}
+.chap>.cn{color:#000;font-weight:700;font-size:1.12em;padding:.8mm 0;border-top:1.2pt solid #000;border-bottom:.6pt solid #000;letter-spacing:.01em}
 .cols{column-count:var(--cc,2);column-gap:2.6mm;padding-top:1.4mm}
 .box{break-inside:avoid;border:.6pt solid #000;border-radius:1.2mm;margin:0 0 2mm;overflow:hidden}
-.box .bt{color:#fff;font-weight:700;padding:.5mm 1.8mm;font-size:1em}
+.box .bt{color:#000;font-weight:700;padding:.5mm 1.8mm;font-size:1em;border-bottom:.6pt solid #000}.box.trap{border-style:dashed}.box.trap .bt{border-bottom-style:dashed}
 .box ul{margin:0;padding:1mm 1.6mm 1mm 4.2mm}
 .box li{margin:.5mm 0}
 .foot{position:absolute;bottom:0;right:0;font-size:6pt}
@@ -22,8 +22,8 @@ h1 small{font-size:8.5pt;font-weight:400}
 function html(){
   return `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>${css}</style></head><body>`+
   sheets.map((s,i)=>`<div class="page" id="p${i}"><div class="inner" id="in${i}"><h1><span>${s.title}</span><small>${s.sub}</small></h1>`+
-   s.chapters.map(c=>`<div class="chap"><div class="cn" style="background:${c.color}">${c.name}</div><div class="cols">`+
-     c.boxes.map(b=>`<div class="box"><div class="bt" style="background:${b.color||c.color}">${b.t}</div><ul>${b.items.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+
+   s.chapters.map(c=>`<div class="chap"><div class="cn">${c.name}</div><div class="cols">`+
+     c.boxes.map(b=>`<div class="box${b.color?' trap':''}"><div class="bt">${b.t}</div><ul>${b.items.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+
    `</div></div>`).join('')+`</div></div>`).join('')+`</body></html>`;
 }
 (async()=>{
