@@ -672,6 +672,204 @@ D.essentiel=[
 
 </script>
 <script>
+// Chapitre 2 (droit) : réécriture alignée sur le document « Révision – Droit égyptien du travail » (formulations simples et directes).
+(function(D){
+  var old=D.fiche.slice(5);          // anciennes sections chap. 2 : 0 caractères, 1 loi, 2 mineurs, 3 apprentissage, 4 femmes, 5 temps, 6 salaires, 7 licenciement
+  D.fiche.splice(5);
+  var P=[
+  {t:"1 · Les 4 caractères communs du droit du travail", items:[
+    "<b>Point de départ :</b> la relation de travail est une relation de <b>dépendance et de subordination</b> → il faut protéger le salarié contre le déséquilibre.",
+    "<b>① Un droit protecteur :</b> il protège le salarié, <b>partie la plus faible</b> dans la relation de subordination. Il vise la sécurité de l'emploi, de bonnes conditions de travail, un salaire raisonnable et la protection sociale (retraite).",
+    "<b>② Un droit d'inégalité :</b> il accorde une <b>protection particulière au salarié</b> (pas de réciprocité). Les règles sont souvent <b>impératives</b> et s'imposent aux parties ; leur violation est <b>sanctionnée</b>.",
+    "<b>③ Un droit d'une certaine instabilité :</b> il évolue et cherche un <b>équilibre</b> entre les intérêts parfois contradictoires de l'entreprise (profit, performance) et du salarié (salaire, stabilité, durée du travail). La <b>flexibilité économique</b> peut modifier le niveau de protection.",
+    "<b>④ Un droit interdisciplinaire :</b> il fait appel au <b>droit pénal</b> (infractions : non-respect de la sécurité, vol d'informations, discrimination) et au <b>droit civil</b> (contrat, droits et obligations)."
+  ]},
+  {t:"2 · La loi égyptienne n° 14 de 2025 : l'essentiel", items:[
+    "<b>Entrée en vigueur : 1er septembre 2025.</b>",
+    "<b>But :</b> <b>moderniser</b> les relations professionnelles et <b>renforcer la protection des salariés</b>.",
+    "<b>Traits à connaître :</b> le <b>caractère impératif (art. 6)</b> · le <b>travail des mineurs</b> · les <b>contrats d'apprentissage</b>. Le cours développe aussi : femmes, temps de travail, congés, salaires, démission/licenciement (voir les compléments)."
+  ]},
+  {t:"3 · Le caractère impératif : article 6", items:[
+    "<b>Règle :</b> toute condition ou convention qui <b>réduit les droits</b> prévus par la loi ou qui entraîne une <b>renonciation</b> aux droits du salarié est <b>nulle et non avenue</b>.",
+    "<b>Mais :</b> les <b>avantages plus favorables</b> (contrat individuel ou collectif, règlement, usages) <b>continuent de s'appliquer</b>.",
+    "<b>Exemple :</b> une clause par laquelle le salarié renonce à un droit légal est <b>sans effet</b>. Un contrat qui accorde plus que le minimum légal <b>reste applicable</b>.",
+    "<b>Détails du cours :</b> la renonciation est visée pendant le contrat <b>ou dans les 3 mois après son expiration</b> ; la clause est nulle <b>même si conclue avant la loi</b> (rétroactivité qui protège le salarié) ; les avantages plus favorables sont maintenus même en cas de <b>changement d'entité juridique ou de transfert de propriété</b>.",
+    "<b>Exemples du cours :</b> renoncer à l'augmentation annuelle = sans effet ; renoncer à ses créances dans les 3 mois après la fin du contrat = le salarié peut toujours les réclamer."
+  ]},
+  {t:"4 · Le travail des mineurs (art. 61–68)", items:[
+    "<b>Enfant</b> = toute personne de <b>moins de 18 ans</b>.",
+    "<b>Emploi interdit avant 15 ans.</b> <b>Formation tolérée dès 14 ans</b> si elle ne gêne pas les études et respecte les conditions légales (carte avec photo délivrée par l'employeur).",
+    "<b>Interdits :</b> travaux dangereux ou nuisibles (santé, sécurité, moralité), activités qui empêchent les études, activités illégales.",
+    "<b>Durée max : 6 h par jour</b> ; pause de <b>1 h ou plus</b> ; <b>jamais plus de 4 h consécutives</b>.",
+    "<b>Interdits aussi :</b> heures supplémentaires · repos hebdomadaire · jours fériés · travail entre <b>19 h et 7 h</b>.",
+    "<b>Détails :</b> conditions fixées par le ministre et le Conseil national de l'enfance et de la maternité (art. 63) ; l'employeur tient un relevé des horaires approuvé, informe (noms, tâches, surveillants) et assure un logement séparé ; les parents ne peuvent pas employer leur enfant en violation de la loi (art. 66 et 68)."
+  ]},
+  {t:"5 · Les contrats d'apprentissage", items:[
+    "<b>En simple :</b> l'apprentissage permet d'<b>apprendre un métier auprès d'un employeur</b> ; c'est un dispositif de formation professionnelle encadré par le droit du travail.",
+    "<b>Apprenti :</b> toute personne qui s'engage auprès d'un employeur pour apprendre une profession, un métier ou un artisanat <b>en échange d'un salaire</b>.",
+    "<b>Apprentissage :</b> forme de développement des compétences (dans ou hors du travail) grâce à une <b>formation structurée</b> en échange d'une <b>rémunération</b>.",
+    "<b>Formation :</b> processus qui permet d'acquérir connaissances, compétences techniques et comportements professionnels pour préparer à un travail approprié."
+  ]},
+  {t:"6 · Réponses rédigées types (prêtes pour l'examen)", items:[
+    "<b>Les 4 caractères communs :</b> Le droit du travail est d'abord <b>protecteur</b>, car il protège le salarié, partie la plus faible. Il est ensuite un droit d'<b>inégalité</b>, car il accorde une protection particulière au salarié et contient des règles impératives. Il est aussi d'une <b>certaine instabilité</b>, car il évolue pour concilier les intérêts de l'entreprise et ceux du salarié. Enfin, il est <b>interdisciplinaire</b>, car il fait appel à d'autres branches du droit, notamment le droit civil et le droit pénal.",
+    "<b>Le caractère impératif (loi 14/2025) :</b> Le caractère impératif signifie que les parties ne peuvent pas conclure un accord qui réduit les droits garantis au salarié par la loi. Selon l'article 6, les conditions ou conventions contraires sont <b>nulles et non avenues</b> dans les situations visées. En revanche, les <b>avantages plus favorables</b> prévus dans les contrats, conventions collectives, règlements ou usages continuent de s'appliquer.",
+    "<b>Les mineurs :</b> Est considéré comme enfant toute personne de moins de <b>18 ans</b>. L'emploi est interdit avant <b>15 ans</b>, mais une formation peut être autorisée dès <b>14 ans</b> sous conditions et sans empêcher les études. Les enfants ne peuvent pas effectuer de travaux dangereux. Leur durée de travail ne peut pas dépasser <b>6 heures par jour</b> ; ils bénéficient d'une pause d'<b>au moins 1 heure</b> et ne travaillent pas plus de <b>4 heures consécutives</b>. Les heures supplémentaires, le travail pendant le repos hebdomadaire et les jours fériés, ainsi que le travail entre <b>19 h et 7 h</b>, sont interdits."
+  ]}
+  ];
+  old[4].t="Compléments · Travail des femmes (art. 4, 5, 53–60)";
+  old[5].t="Compléments · Temps de travail et congés";
+  old[6].t="Compléments · Salaires et rémunérations";
+  old[7].t="Compléments · Démission et licenciement";
+  P.concat(old.slice(4)).forEach(function(s){s.ch=2;D.fiche.push(s)});
+
+  D.essentiel[1]={ch:2,
+   idee:"Le droit du travail a <b>4 caractères communs</b> : protecteur, d'inégalité, d'une certaine instabilité, interdisciplinaire. La <b>loi n° 14 de 2025</b> (en vigueur le <b>1er sept. 2025</b>) vise à <b>moderniser</b> les relations de travail et à <b>renforcer la protection des salariés</b>. À retenir : son <b>caractère impératif (art. 6)</b>, le <b>travail des mineurs</b> et l'<b>apprentissage</b>.",
+   groups:[
+    {h:"1 · Les 4 caractères communs", items:[
+      "<b>Protecteur :</b> protège le salarié, <b>partie la plus faible</b> (sécurité de l'emploi, bonnes conditions, salaire raisonnable, protection sociale).",
+      "<b>D'inégalité :</b> protection particulière du salarié ; règles souvent <b>impératives</b>, leur violation est sanctionnée.",
+      "<b>D'une certaine instabilité :</b> évolue et concilie l'entreprise (profit, performance) et le salarié (salaire, stabilité, durée du travail) ; la <b>flexibilité</b> peut modifier la protection.",
+      "<b>Interdisciplinaire :</b> fait appel au <b>droit pénal</b> (infractions) et au <b>droit civil</b> (contrat, obligations)."
+    ]},
+    {h:"2 · La loi n° 14 de 2025", items:[
+      "<b>En vigueur le 1er septembre 2025.</b> But : <b>moderniser</b> les relations professionnelles et <b>renforcer la protection des salariés</b>."
+    ]},
+    {h:"3 · Caractère impératif : article 6", items:[
+      "Toute condition ou convention qui <b>réduit les droits</b> prévus par la loi ou organise une <b>renonciation</b> aux droits du salarié est <b>nulle et non avenue</b>.",
+      "Les <b>avantages plus favorables</b> (contrat, convention collective, règlement, usages) <b>continuent de s'appliquer</b>.",
+      "<b>Exemple :</b> clause de renonciation à un droit légal = sans effet ; avantage supérieur au minimum légal = maintenu.",
+      "<b>Détails du cours :</b> renonciation visée pendant le contrat <b>ou dans les 3 mois après</b> ; nulle <b>même si conclue avant la loi</b> ; avantages maintenus même en cas de changement d'entité juridique ou transfert de propriété."
+    ]},
+    {h:"4 · Mineurs", items:[
+      "<b>Enfant = moins de 18 ans</b> · emploi interdit avant <b>15 ans</b> · formation tolérée dès <b>14 ans</b> (sans gêner les études).",
+      "Pas de travaux <b>dangereux</b> (santé, sécurité, moralité) ni qui empêchent les études, ni illégaux.",
+      "<b>6 h/jour max</b> · pause <b>≥ 1 h</b> · <b>4 h consécutives max</b>.",
+      "Interdits : <b>heures supp</b>, <b>repos hebdomadaire</b>, <b>jours fériés</b>, <b>19 h–7 h</b>."
+    ]},
+    {h:"5 · Apprentissage", items:[
+      "Permet d'<b>apprendre un métier auprès d'un employeur</b>, en formation structurée contre <b>rémunération</b> (apprenti = apprend <b>contre salaire</b>)."
+    ]},
+    {h:"6 · Compléments du cours (au-delà de la fiche de révision)", items:[
+      "<b>Femmes :</b> non-discrimination (art. 5), <b>salaire égal</b> (art. 53) ; maternité <b>4 mois</b> (avant : 3), <b>≥ 45 j après</b>, <b>3 fois max</b> (art. 54) ; <b>−1 h/jour dès le 6e mois</b> ; allaitement <b>2 ans</b>, 2 pauses ≥ ½ h ; congé sans solde <b>≤ 2 ans</b> (établissement de <b>50</b>) ; crèche dès <b>100 travailleuses</b>.",
+      "<b>Temps de travail :</b> <b>8 h/jour ou 48 h/semaine</b> ; repos ≥ 24 h ; heures supp majorées. <b>Congés :</b> <b>21 jours</b>, <b>30</b> après 10 ans ou à 50 ans.",
+      "<b>Salaire :</b> minimum fixé par le Conseil national des salaires (2 700 EGP en 2019) ; <b>+3 %/an</b> minimum ; amende <b>2 000–20 000 L.E.</b> par salarié.",
+      "<b>Licenciement :</b> formulaire n° 6 <b>supprimé</b> ; décision judiciaire définitive ; tribunaux spécialisés (<b>90 jours</b>) ; art. 13 de la Constitution."
+    ]}
+   ],
+   logique:[
+    "<b>En 3 phrases :</b> le salarié est la partie faible → le droit du travail le protège (4 caractères) → la loi de 2025 rend cette protection <b>impérative</b> (art. 6) et protège aussi les plus vulnérables (enfants, apprentis).",
+    "<b>Art. 6 en une idée :</b> on <b>annule</b> ce qui réduit les droits du salarié ; on <b>maintient</b> ce qui les améliore.",
+    "<b>Les 4 caractères</b> se retiennent par un mot-clé : <b>protecteur · inégalité · instabilité (flexibilité) · interdisciplinaire (pénal + civil)</b>."
+   ],
+   pieges:[
+    "<b>14 / 15 / 18 ans</b> : formation / emploi / fin de l'enfance.",
+    "<b>6 h par jour</b> ET <b>4 h consécutives</b> max ; nuit interdite de <b>19 h à 7 h</b> (pas 22 h–6 h).",
+    "L'art. 6 annule les clauses qui <b>réduisent</b> les droits ; il ne touche pas aux avantages <b>plus favorables</b>.",
+    "Compléments : <b>50</b> travailleurs (congé sans solde) vs <b>100</b> travailleuses (crèche) · maternité <b>4 mois</b> (avant : 3) · <b>21/30 jours</b> (10 ans <b>ou</b> 50 ans)."
+   ]};
+})(window.DATA.droit);
+
+</script>
+<script>
+(function(D){
+  var E=D.en;
+  var old=E.fiche.slice(5);
+  E.fiche.splice(5);
+  var P=[
+  {t:"1 · The 4 common characteristics of labour law", items:[
+    "<b>Starting point:</b> the employment relationship is one of <b>dependence and subordination</b> → the employee must be protected against the imbalance.",
+    "<b>① A protective law:</b> it protects the employee, the <b>weaker party</b> in the relationship of subordination. It aims at job security, good working conditions, reasonable pay and social protection (retirement).",
+    "<b>② A law of inequality:</b> it grants <b>special protection to the employee</b> (no reciprocity). Rules are often <b>mandatory</b> and bind the parties; breaching them is <b>sanctioned</b>.",
+    "<b>③ A law of a certain instability:</b> it evolves and seeks a <b>balance</b> between the sometimes conflicting interests of the company (profit, performance) and the employee (pay, stability, working time). <b>Economic flexibility</b> can change the level of protection.",
+    "<b>④ An interdisciplinary law:</b> it draws on <b>criminal law</b> (offences: breach of safety, theft of information, discrimination) and <b>civil law</b> (contract, rights and obligations)."
+  ]},
+  {t:"2 · Egyptian law no. 14 of 2025: the essentials", items:[
+    "<b>In force since 1 September 2025.</b>",
+    "<b>Aim:</b> <b>modernise</b> professional relations and <b>strengthen employee protection</b>.",
+    "<b>Features to know:</b> the <b>mandatory nature (art. 6)</b> · <b>child labour</b> · <b>apprenticeship contracts</b>. The course also covers: women, working time, leave, pay, resignation/dismissal (see the supplements)."
+  ]},
+  {t:"3 · The mandatory nature: article 6", items:[
+    "<b>Rule:</b> any condition or agreement that <b>reduces the rights</b> provided by law or leads to a <b>waiver</b> of the employee's rights is <b>null and void</b>.",
+    "<b>But:</b> <b>more favourable advantages</b> (individual or collective contract, regulations, customs) <b>continue to apply</b>.",
+    "<b>Example:</b> a clause in which the employee waives a legal right has <b>no effect</b>. A contract granting more than the legal minimum <b>remains applicable</b>.",
+    "<b>Course details:</b> the waiver is covered during the contract <b>or within 3 months after it expires</b>; the clause is void <b>even if concluded before the law</b> (retroactivity that protects the employee); more favourable advantages are kept even on a <b>change of legal entity or transfer of ownership</b>.",
+    "<b>Course examples:</b> waiving the annual raise = no effect; waiving claims within 3 months after the contract ends = the employee can still claim them."
+  ]},
+  {t:"4 · Child labour (art. 61–68)", items:[
+    "<b>Child</b> = anyone <b>under 18</b>.",
+    "<b>Employment forbidden before 15.</b> <b>Training tolerated from 14</b> if it does not interfere with studies and meets legal conditions (photo card issued by the employer).",
+    "<b>Forbidden:</b> dangerous or harmful work (health, safety, morals), activities that prevent schooling, illegal activities.",
+    "<b>Max duration: 6 h per day</b>; break of <b>1 h or more</b>; <b>never more than 4 consecutive hours</b>.",
+    "<b>Also forbidden:</b> overtime · weekly rest · public holidays · work between <b>7 pm and 7 am</b>.",
+    "<b>Details:</b> conditions set by the minister and the National Council for Childhood and Motherhood (art. 63); the employer keeps an approved record of hours, informs (names, tasks, supervisors) and provides separate housing; parents may not employ their child in breach of the law (art. 66 and 68)."
+  ]},
+  {t:"5 · Apprenticeship contracts", items:[
+    "<b>In short:</b> apprenticeship lets someone <b>learn a trade with an employer</b>; it is a vocational training scheme governed by labour law.",
+    "<b>Apprentice:</b> anyone who commits to an employer to learn a profession, trade or craft <b>in exchange for a wage</b>.",
+    "<b>Apprenticeship:</b> a form of skills development (within or outside work) through <b>structured training</b> in exchange for <b>remuneration</b>.",
+    "<b>Training:</b> the process of acquiring knowledge, technical skills and professional behaviours to prepare for suitable work."
+  ]},
+  {t:"6 · Model written answers (exam-ready)", items:[
+    "<b>The 4 common characteristics:</b> Labour law is first <b>protective</b>, because it protects the employee, the weaker party. It is then a law of <b>inequality</b>, because it gives special protection to the employee and contains mandatory rules. It is also of a <b>certain instability</b>, because it evolves to reconcile the interests of the company and the employee. Finally, it is <b>interdisciplinary</b>, because it draws on other branches of law, notably civil and criminal law.",
+    "<b>The mandatory nature (law 14/2025):</b> The mandatory nature means the parties cannot conclude an agreement that reduces the rights the law guarantees the employee. Under article 6, contrary conditions or agreements are <b>null and void</b> in the situations covered. However, <b>more favourable advantages</b> in contracts, collective agreements, regulations or customs continue to apply.",
+    "<b>Minors:</b> A child is anyone under <b>18</b>. Employment is forbidden before <b>15</b>, but training may be allowed from <b>14</b> under conditions and without preventing studies. Children may not do dangerous work. Their working time may not exceed <b>6 hours a day</b>; they get a break of <b>at least 1 hour</b> and do not work more than <b>4 consecutive hours</b>. Overtime, work during weekly rest and public holidays, and work between <b>7 pm and 7 am</b> are forbidden."
+  ]}
+  ];
+  old[4].t="Supplements · Women's work (art. 4, 5, 53–60)";
+  old[5].t="Supplements · Working time and leave";
+  old[6].t="Supplements · Wages and remuneration";
+  old[7].t="Supplements · Resignation and dismissal";
+  P.concat(old.slice(4)).forEach(function(s){E.fiche.push(s)});
+
+  E.essentiel[1]={
+   idee:"Labour law has <b>4 common characteristics</b>: protective, unequal, somewhat unstable, interdisciplinary. <b>Law no. 14 of 2025</b> (in force <b>1 Sept. 2025</b>) aims to <b>modernise</b> labour relations and <b>strengthen employee protection</b>. Remember: its <b>mandatory nature (art. 6)</b>, <b>child labour</b> and <b>apprenticeship</b>.",
+   groups:[
+    {h:"1 · The 4 common characteristics", items:[
+      "<b>Protective:</b> protects the employee, the <b>weaker party</b> (job security, good conditions, reasonable pay, social protection).",
+      "<b>Of inequality:</b> special protection for the employee; rules often <b>mandatory</b>, breaches sanctioned.",
+      "<b>Of a certain instability:</b> evolves and reconciles the company (profit, performance) and the employee (pay, stability, working time); <b>flexibility</b> can change the protection.",
+      "<b>Interdisciplinary:</b> draws on <b>criminal law</b> (offences) and <b>civil law</b> (contract, obligations)."
+    ]},
+    {h:"2 · Law no. 14 of 2025", items:[
+      "<b>In force on 1 September 2025.</b> Aim: <b>modernise</b> professional relations and <b>strengthen employee protection</b>."
+    ]},
+    {h:"3 · Mandatory nature: article 6", items:[
+      "Any condition or agreement that <b>reduces the rights</b> provided by law or arranges a <b>waiver</b> of employee rights is <b>null and void</b>.",
+      "<b>More favourable advantages</b> (contract, collective agreement, regulations, customs) <b>continue to apply</b>.",
+      "<b>Example:</b> clause waiving a legal right = no effect; advantage above the legal minimum = kept.",
+      "<b>Course details:</b> waiver covered during the contract <b>or within 3 months after</b>; void <b>even if concluded before the law</b>; advantages kept even on a change of legal entity or transfer of ownership."
+    ]},
+    {h:"4 · Minors", items:[
+      "<b>Child = under 18</b> · employment forbidden before <b>15</b> · training tolerated from <b>14</b> (without harming studies).",
+      "No <b>dangerous</b> work (health, safety, morals), none that prevents studies, none illegal.",
+      "<b>6 h/day max</b> · break <b>≥ 1 h</b> · <b>4 consecutive hours max</b>.",
+      "Forbidden: <b>overtime</b>, <b>weekly rest</b>, <b>public holidays</b>, <b>7 pm–7 am</b>."
+    ]},
+    {h:"5 · Apprenticeship", items:[
+      "Lets someone <b>learn a trade with an employer</b>, through structured training against <b>remuneration</b> (apprentice = learns <b>for a wage</b>)."
+    ]},
+    {h:"6 · Supplements from the course (beyond the revision sheet)", items:[
+      "<b>Women:</b> non-discrimination (art. 5), <b>equal pay</b> (art. 53); maternity <b>4 months</b> (before: 3), <b>≥ 45 days after</b>, <b>3 times max</b> (art. 54); <b>−1 h/day from the 6th month</b>; breastfeeding <b>2 years</b>, 2 breaks ≥ ½ h; unpaid leave <b>≤ 2 years</b> (establishment of <b>50</b>); nursery from <b>100 women workers</b>.",
+      "<b>Working time:</b> <b>8 h/day or 48 h/week</b>; rest ≥ 24 h; overtime premium. <b>Leave:</b> <b>21 days</b>, <b>30</b> after 10 years or at 50.",
+      "<b>Wages:</b> minimum set by the National Wages Council (EGP 2,700 in 2019); <b>+3 %/year</b> minimum; fine <b>EGP 2,000–20,000</b> per employee.",
+      "<b>Dismissal:</b> form no. 6 <b>abolished</b>; final court decision; specialised courts (<b>90 days</b>); art. 13 of the Constitution."
+    ]}
+   ],
+   logique:[
+    "<b>In 3 sentences:</b> the employee is the weaker party → labour law protects them (4 characteristics) → the 2025 law makes that protection <b>mandatory</b> (art. 6) and also protects the most vulnerable (children, apprentices).",
+    "<b>Art. 6 in one idea:</b> what <b>reduces</b> the employee's rights is <b>cancelled</b>; what <b>improves</b> them is <b>kept</b>.",
+    "<b>The 4 characteristics</b> by keyword: <b>protective · inequality · instability (flexibility) · interdisciplinary (criminal + civil)</b>."
+   ],
+   pieges:[
+    "<b>14 / 15 / 18 years:</b> training / employment / end of childhood.",
+    "<b>6 h a day</b> AND <b>4 consecutive hours</b> max; night forbidden <b>7 pm to 7 am</b> (not 10 pm–6 am).",
+    "Art. 6 cancels clauses that <b>reduce</b> rights; it does not touch <b>more favourable</b> advantages.",
+    "Supplements: <b>50</b> workers (unpaid leave) vs <b>100</b> women workers (nursery) · maternity <b>4 months</b> (before: 3) · <b>21/30 days</b> (10 years <b>or</b> 50)."
+   ]};
+})(window.DATA.droit);
+
+</script>
+<script>
 window.DATA = window.DATA || {};
 window.DATA.eco = {
   title: "Économie européenne",
