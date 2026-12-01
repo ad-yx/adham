@@ -24,8 +24,8 @@ module.exports=[
     "Convention ≠ recommandation · Conv. collective ≠ règlement intérieur · Décret ≠ arrêté · Jurisprudence sous la loi (mais « faute lourde » = création jurisprudentielle) · Retenir <b>137 de 1983</b>."]}
   ]},
   {name:"CHAPITRE 2 · Traits caractéristiques du nouveau code (loi n° 14 de 2025)", color:C.b, boxes:[
-   {t:"4 caractères du droit du travail", items:[
-    "<b>Protecteur</b> (salarié = partie faible) · <b>d'inégalité</b> (règles impératives, pas de réciprocité) · <b>d'une certaine instabilité</b> (flexibilité vs protection ; profit vs stabilité) · <b>interdisciplinaire</b> (pénal : sécurité, vol d'infos, discrimination ; civil : contrat)."]},
+   {t:"5 caractères du droit du travail", items:[
+    "<b>Protecteur</b> (salarié = partie faible) · <b>d'inégalité</b> (règles impératives, pas de réciprocité) · <b>d'une certaine instabilité</b> (flexibilité vs protection) · <b>d'équilibre social</b> (concilie salarié : stabilité, salaire / employeur : performance, profit) · <b>interdisciplinaire</b> (pénal : sécurité, vol d'infos, discrimination ; civil : contrat)."]},
    {t:"Loi 14/2025 et art. 6 (impératif)", items:[
     "En vigueur le <b>1er sept. 2025</b>.",
     "<b>Art. 6 :</b> nulle toute clause qui <b>réduit les droits</b> ou implique une <b>renonciation</b> pendant le contrat <b>ou dans les 3 mois après</b> ; <b>même conclue avant la loi</b>. Avantages plus favorables <b>maintenus</b>, même si changement d'entité juridique ou transfert de propriété."]},

@@ -32,6 +32,9 @@ var more=[
 ["Droit du travail : quelles sont les deux dimensions des relations qu'il organise ?","Individuelles (employeur–salarié) et collectives (employeur–collectivité des salariés).",1],
 // ===== CHAPITRE 2 =====
 ["Quelle relation est à l'origine des caractères du droit du travail ?","La relation salarié–employeur, caractérisée par la dépendance et la subordination ; d'où l'obligation de protéger le salarié contre le déséquilibre.",2],
+["Droit d'équilibre social : que signifie-t-il ?","Il cherche à concilier les intérêts parfois opposés du salarié (stabilité, sécurité, salaire) et de l'employeur (performance, profit).",2],
+["Démission vs licenciement ?","Démission : rupture à l'initiative du salarié. Licenciement : rupture à l'initiative de l'employeur.",2],
+["Protections des femmes et des mineurs (loi 14/2025) : résumé pour un développement ?","Femmes : non-discrimination, salaire égal (art. 53), maternité 4 mois (≥ 45 j après, 3 fois max), −1 h/jour dès le 6e mois, pas d'heures supp, allaitement (2 pauses ≥ ½ h pendant 2 ans), congé sans solde (≤ 2 ans), démission sous 3 mois, crèche (100 travailleuses). Mineurs : < 18 ans, emploi dès 15 ans, formation dès 14 ans, 6 h/jour, pause ≥ 1 h, 4 h consécutives max, pas d'heures supp/repos/fériés/19 h–7 h.",2],
 ["Droit protecteur : de qui prend-il la part et que mérite le salarié ?","Du salarié (partie la plus faible) : sécurité dans l'emploi, bonnes conditions de travail, salaire raisonnable, droit à la retraite.",2],
 ["Quelle conséquence du caractère « d'inégalité » pour les règles du droit du travail ?","Elles ont un caractère impératif, opposable aux parties ; toute tentative de l'employeur de ne pas les respecter est sanctionnée.",2],
 ["Quels intérêts contradictoires expliquent « l'instabilité » du droit du travail ?","Entreprise : créer des profits. Salarié : mode de vie stable (salaire, durée de travail définie, âge de retraite).",2],

@@ -3,12 +3,13 @@
   var old=E.fiche.slice(5);
   E.fiche.splice(5);
   var P=[
-  {t:"1 · The 4 common characteristics of labour law", items:[
-    "<b>Starting point:</b> the employment relationship is one of <b>dependence and subordination</b> → the employee must be protected against the imbalance.",
+  {t:"1 · The 5 common characteristics of labour law", items:[
+    "<b>Starting point:</b> the employment relationship is one of <b>dependence and subordination</b> → the employee must be protected against the imbalance. The course announces <b>5 characteristics</b>: protective, of inequality, of instability, of social balance, interdisciplinary (in detail, social balance is explained together with instability).",
     "<b>① A protective law:</b> it protects the employee, the <b>weaker party</b> in the relationship of subordination. It aims at job security, good working conditions, reasonable pay and social protection (retirement).",
     "<b>② A law of inequality:</b> it grants <b>special protection to the employee</b> (no reciprocity). Rules are often <b>mandatory</b> and bind the parties; breaching them is <b>sanctioned</b>.",
-    "<b>③ A law of a certain instability:</b> it evolves and seeks a <b>balance</b> between the sometimes conflicting interests of the company (profit, performance) and the employee (pay, stability, working time). <b>Economic flexibility</b> can change the level of protection.",
-    "<b>④ An interdisciplinary law:</b> it draws on <b>criminal law</b> (offences: breach of safety, theft of information, discrimination) and <b>civil law</b> (contract, rights and obligations)."
+    "<b>③ A law of a certain instability:</b> it evolves with social and economic change; it must reconcile employee protection with the <b>flexibility</b> the company needs for its performance. Economic flexibility can change the level of protection.",
+    "<b>④ A law of social balance:</b> it seeks to <b>reconcile the sometimes opposing interests</b> of the employee (stability, security, pay, defined working time) and the employer (performance, profit).",
+    "<b>⑤ An interdisciplinary law:</b> it draws on <b>criminal law</b> (offences: breach of safety, theft of information, discrimination) and <b>civil law</b> (contract, rights and obligations)."
   ]},
   {t:"2 · Egyptian law no. 14 of 2025: the essentials", items:[
     "<b>In force since 1 September 2025.</b>",
@@ -37,7 +38,7 @@
     "<b>Training:</b> the process of acquiring knowledge, technical skills and professional behaviours to prepare for suitable work."
   ]},
   {t:"6 · Model written answers (exam-ready)", items:[
-    "<b>The 4 common characteristics:</b> Labour law is first <b>protective</b>, because it protects the employee, the weaker party. It is then a law of <b>inequality</b>, because it gives special protection to the employee and contains mandatory rules. It is also of a <b>certain instability</b>, because it evolves to reconcile the interests of the company and the employee. Finally, it is <b>interdisciplinary</b>, because it draws on other branches of law, notably civil and criminal law.",
+    "<b>The 5 common characteristics:</b> Labour law is <b>protective</b>, because it protects the employee; a law of <b>inequality</b>, because it favours the weaker party (mandatory rules); of a <b>certain instability</b>, because it evolves with economic and social realities (flexibility); of <b>social balance</b>, because it reconciles the parties' interests (employer: performance and profit; employee: pay, stability, good conditions); and <b>interdisciplinary</b>, because it draws on other branches of law, notably civil law (contract, rights, obligations) and criminal law (offences: safety, discrimination).",
     "<b>The mandatory nature (law 14/2025):</b> The mandatory nature means the parties cannot conclude an agreement that reduces the rights the law guarantees the employee. Under article 6, contrary conditions or agreements are <b>null and void</b> in the situations covered. However, <b>more favourable advantages</b> in contracts, collective agreements, regulations or customs continue to apply.",
     "<b>Minors:</b> A child is anyone under <b>18</b>. Employment is forbidden before <b>15</b>, but training may be allowed from <b>14</b> under conditions and without preventing studies. Children may not do dangerous work. Their working time may not exceed <b>6 hours a day</b>; they get a break of <b>at least 1 hour</b> and do not work more than <b>4 consecutive hours</b>. Overtime, work during weekly rest and public holidays, and work between <b>7 pm and 7 am</b> are forbidden."
   ]}
@@ -46,15 +47,17 @@
   old[5].t="Supplements · Working time and leave";
   old[6].t="Supplements · Wages and remuneration";
   old[7].t="Supplements · Resignation and dismissal";
+  old[7].items.unshift("<b>Definitions:</b> <b>resignation</b> is termination at the <b>employee's</b> initiative; <b>dismissal</b> is termination at the <b>employer's</b> initiative.");
   P.concat(old.slice(4)).forEach(function(s){E.fiche.push(s)});
 
   E.essentiel[1]={
-   idee:"Labour law has <b>4 common characteristics</b>: protective, unequal, somewhat unstable, interdisciplinary. <b>Law no. 14 of 2025</b> (in force <b>1 Sept. 2025</b>) aims to <b>modernise</b> labour relations and <b>strengthen employee protection</b>. Remember: its <b>mandatory nature (art. 6)</b>, <b>child labour</b> and <b>apprenticeship</b>.",
+   idee:"Labour law has <b>5 common characteristics</b>: protective, unequal, somewhat unstable, of social balance, interdisciplinary. <b>Law no. 14 of 2025</b> (in force <b>1 Sept. 2025</b>) aims to <b>modernise</b> labour relations and <b>strengthen employee protection</b>. Remember: its <b>mandatory nature (art. 6)</b>, <b>child labour</b> and <b>apprenticeship</b>.",
    groups:[
-    {h:"1 · The 4 common characteristics", items:[
+    {h:"1 · The 5 common characteristics", items:[
       "<b>Protective:</b> protects the employee, the <b>weaker party</b> (job security, good conditions, reasonable pay, social protection).",
       "<b>Of inequality:</b> special protection for the employee; rules often <b>mandatory</b>, breaches sanctioned.",
-      "<b>Of a certain instability:</b> evolves and reconciles the company (profit, performance) and the employee (pay, stability, working time); <b>flexibility</b> can change the protection.",
+      "<b>Of a certain instability:</b> evolves with social and economic change; the <b>flexibility</b> the company needs can change the protection.",
+      "<b>Of social balance:</b> <b>reconciles opposing interests</b>: employee (stability, security, pay) / employer (performance, profit).",
       "<b>Interdisciplinary:</b> draws on <b>criminal law</b> (offences) and <b>civil law</b> (contract, obligations)."
     ]},
     {h:"2 · Law no. 14 of 2025", items:[
@@ -83,9 +86,9 @@
     ]}
    ],
    logique:[
-    "<b>In 3 sentences:</b> the employee is the weaker party → labour law protects them (4 characteristics) → the 2025 law makes that protection <b>mandatory</b> (art. 6) and also protects the most vulnerable (children, apprentices).",
+    "<b>In 3 sentences:</b> the employee is the weaker party → labour law protects them (5 characteristics) → the 2025 law makes that protection <b>mandatory</b> (art. 6) and also protects the most vulnerable (children, apprentices).",
     "<b>Art. 6 in one idea:</b> what <b>reduces</b> the employee's rights is <b>cancelled</b>; what <b>improves</b> them is <b>kept</b>.",
-    "<b>The 4 characteristics</b> by keyword: <b>protective · inequality · instability (flexibility) · interdisciplinary (criminal + civil)</b>."
+    "<b>The 5 characteristics</b> by keyword: <b>protective · inequality · instability (flexibility) · social balance (reconcile) · interdisciplinary (criminal + civil)</b>."
    ],
    pieges:[
     "<b>14 / 15 / 18 years:</b> training / employment / end of childhood.",

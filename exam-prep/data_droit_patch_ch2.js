@@ -3,12 +3,13 @@
   var old=D.fiche.slice(5);          // anciennes sections chap. 2 : 0 caractères, 1 loi, 2 mineurs, 3 apprentissage, 4 femmes, 5 temps, 6 salaires, 7 licenciement
   D.fiche.splice(5);
   var P=[
-  {t:"1 · Les 4 caractères communs du droit du travail", items:[
-    "<b>Point de départ :</b> la relation de travail est une relation de <b>dépendance et de subordination</b> → il faut protéger le salarié contre le déséquilibre.",
+  {t:"1 · Les 5 caractères communs du droit du travail", items:[
+    "<b>Point de départ :</b> la relation de travail est une relation de <b>dépendance et de subordination</b> → il faut protéger le salarié contre le déséquilibre. Le cours annonce <b>5 caractères</b> : protecteur, d'inégalité, d'instabilité, d'équilibre social, interdisciplinaire (en détail, l'équilibre social est expliqué avec l'instabilité).",
     "<b>① Un droit protecteur :</b> il protège le salarié, <b>partie la plus faible</b> dans la relation de subordination. Il vise la sécurité de l'emploi, de bonnes conditions de travail, un salaire raisonnable et la protection sociale (retraite).",
     "<b>② Un droit d'inégalité :</b> il accorde une <b>protection particulière au salarié</b> (pas de réciprocité). Les règles sont souvent <b>impératives</b> et s'imposent aux parties ; leur violation est <b>sanctionnée</b>.",
-    "<b>③ Un droit d'une certaine instabilité :</b> il évolue et cherche un <b>équilibre</b> entre les intérêts parfois contradictoires de l'entreprise (profit, performance) et du salarié (salaire, stabilité, durée du travail). La <b>flexibilité économique</b> peut modifier le niveau de protection.",
-    "<b>④ Un droit interdisciplinaire :</b> il fait appel au <b>droit pénal</b> (infractions : non-respect de la sécurité, vol d'informations, discrimination) et au <b>droit civil</b> (contrat, droits et obligations)."
+    "<b>③ Un droit d'une certaine instabilité :</b> il évolue selon les changements sociaux et économiques ; il doit concilier la protection du salarié avec la <b>flexibilité</b> nécessaire à l'entreprise et à sa performance. La flexibilité économique peut modifier le niveau de protection.",
+    "<b>④ Un droit d'équilibre social :</b> il cherche à <b>concilier les intérêts parfois opposés</b> du salarié (stabilité, sécurité, salaire, durée du travail définie) et de l'employeur (performance, profit).",
+    "<b>⑤ Un droit interdisciplinaire :</b> il fait appel au <b>droit pénal</b> (infractions : non-respect de la sécurité, vol d'informations, discrimination) et au <b>droit civil</b> (contrat, droits et obligations)."
   ]},
   {t:"2 · La loi égyptienne n° 14 de 2025 : l'essentiel", items:[
     "<b>Entrée en vigueur : 1er septembre 2025.</b>",
@@ -37,7 +38,7 @@
     "<b>Formation :</b> processus qui permet d'acquérir connaissances, compétences techniques et comportements professionnels pour préparer à un travail approprié."
   ]},
   {t:"6 · Réponses rédigées types (prêtes pour l'examen)", items:[
-    "<b>Les 4 caractères communs :</b> Le droit du travail est d'abord <b>protecteur</b>, car il protège le salarié, partie la plus faible. Il est ensuite un droit d'<b>inégalité</b>, car il accorde une protection particulière au salarié et contient des règles impératives. Il est aussi d'une <b>certaine instabilité</b>, car il évolue pour concilier les intérêts de l'entreprise et ceux du salarié. Enfin, il est <b>interdisciplinaire</b>, car il fait appel à d'autres branches du droit, notamment le droit civil et le droit pénal.",
+    "<b>Les 5 caractères communs :</b> Le droit du travail est <b>protecteur</b>, car il protège le salarié ; d'<b>inégalité</b>, car il favorise la partie la plus faible (règles impératives) ; d'une <b>certaine instabilité</b>, car il évolue avec les réalités économiques et sociales (flexibilité) ; d'<b>équilibre social</b>, car il concilie les intérêts des parties (employeur : performance et profit ; salarié : salaire, stabilité, bonnes conditions) ; et <b>interdisciplinaire</b>, car il fait appel à d'autres branches du droit, notamment le droit civil (contrat, droits, obligations) et le droit pénal (infractions : sécurité, discrimination).",
     "<b>Le caractère impératif (loi 14/2025) :</b> Le caractère impératif signifie que les parties ne peuvent pas conclure un accord qui réduit les droits garantis au salarié par la loi. Selon l'article 6, les conditions ou conventions contraires sont <b>nulles et non avenues</b> dans les situations visées. En revanche, les <b>avantages plus favorables</b> prévus dans les contrats, conventions collectives, règlements ou usages continuent de s'appliquer.",
     "<b>Les mineurs :</b> Est considéré comme enfant toute personne de moins de <b>18 ans</b>. L'emploi est interdit avant <b>15 ans</b>, mais une formation peut être autorisée dès <b>14 ans</b> sous conditions et sans empêcher les études. Les enfants ne peuvent pas effectuer de travaux dangereux. Leur durée de travail ne peut pas dépasser <b>6 heures par jour</b> ; ils bénéficient d'une pause d'<b>au moins 1 heure</b> et ne travaillent pas plus de <b>4 heures consécutives</b>. Les heures supplémentaires, le travail pendant le repos hebdomadaire et les jours fériés, ainsi que le travail entre <b>19 h et 7 h</b>, sont interdits."
   ]}
@@ -46,15 +47,17 @@
   old[5].t="Compléments · Temps de travail et congés";
   old[6].t="Compléments · Salaires et rémunérations";
   old[7].t="Compléments · Démission et licenciement";
+  old[7].items.unshift("<b>Définitions :</b> la <b>démission</b> est la rupture à l'initiative du <b>salarié</b> ; le <b>licenciement</b> est la rupture à l'initiative de l'<b>employeur</b>.");
   P.concat(old.slice(4)).forEach(function(s){s.ch=2;D.fiche.push(s)});
 
   D.essentiel[1]={ch:2,
-   idee:"Le droit du travail a <b>4 caractères communs</b> : protecteur, d'inégalité, d'une certaine instabilité, interdisciplinaire. La <b>loi n° 14 de 2025</b> (en vigueur le <b>1er sept. 2025</b>) vise à <b>moderniser</b> les relations de travail et à <b>renforcer la protection des salariés</b>. À retenir : son <b>caractère impératif (art. 6)</b>, le <b>travail des mineurs</b> et l'<b>apprentissage</b>.",
+   idee:"Le droit du travail a <b>5 caractères communs</b> : protecteur, d'inégalité, d'une certaine instabilité, d'équilibre social, interdisciplinaire. La <b>loi n° 14 de 2025</b> (en vigueur le <b>1er sept. 2025</b>) vise à <b>moderniser</b> les relations de travail et à <b>renforcer la protection des salariés</b>. À retenir : son <b>caractère impératif (art. 6)</b>, le <b>travail des mineurs</b> et l'<b>apprentissage</b>.",
    groups:[
-    {h:"1 · Les 4 caractères communs", items:[
+    {h:"1 · Les 5 caractères communs", items:[
       "<b>Protecteur :</b> protège le salarié, <b>partie la plus faible</b> (sécurité de l'emploi, bonnes conditions, salaire raisonnable, protection sociale).",
       "<b>D'inégalité :</b> protection particulière du salarié ; règles souvent <b>impératives</b>, leur violation est sanctionnée.",
-      "<b>D'une certaine instabilité :</b> évolue et concilie l'entreprise (profit, performance) et le salarié (salaire, stabilité, durée du travail) ; la <b>flexibilité</b> peut modifier la protection.",
+      "<b>D'une certaine instabilité :</b> évolue avec les changements sociaux et économiques ; la <b>flexibilité</b> nécessaire à l'entreprise peut modifier la protection.",
+      "<b>D'équilibre social :</b> <b>concilie les intérêts opposés</b> : salarié (stabilité, sécurité, salaire) / employeur (performance, profit).",
       "<b>Interdisciplinaire :</b> fait appel au <b>droit pénal</b> (infractions) et au <b>droit civil</b> (contrat, obligations)."
     ]},
     {h:"2 · La loi n° 14 de 2025", items:[
@@ -83,9 +86,9 @@
     ]}
    ],
    logique:[
-    "<b>En 3 phrases :</b> le salarié est la partie faible → le droit du travail le protège (4 caractères) → la loi de 2025 rend cette protection <b>impérative</b> (art. 6) et protège aussi les plus vulnérables (enfants, apprentis).",
+    "<b>En 3 phrases :</b> le salarié est la partie faible → le droit du travail le protège (5 caractères) → la loi de 2025 rend cette protection <b>impérative</b> (art. 6) et protège aussi les plus vulnérables (enfants, apprentis).",
     "<b>Art. 6 en une idée :</b> on <b>annule</b> ce qui réduit les droits du salarié ; on <b>maintient</b> ce qui les améliore.",
-    "<b>Les 4 caractères</b> se retiennent par un mot-clé : <b>protecteur · inégalité · instabilité (flexibilité) · interdisciplinaire (pénal + civil)</b>."
+    "<b>Les 5 caractères</b> se retiennent par un mot-clé : <b>protecteur · inégalité · instabilité (flexibilité) · équilibre social (concilier) · interdisciplinaire (pénal + civil)</b>."
    ],
    pieges:[
     "<b>14 / 15 / 18 ans</b> : formation / emploi / fin de l'enfance.",
